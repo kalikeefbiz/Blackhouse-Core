@@ -1,0 +1,20 @@
+{
+  "name": "@kalikeefbiz/bh-workspace-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Black House Core workspace web app. Built, not deployed: only the fixture-data reference build is published.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:reference": "BH_DATA=fixtures vite build --outDir dist-reference",
+    "preview:reference": "vite preview --outDir dist-reference --host 127.0.0.1 --port 4173 --strictPort"
+  },
+  "dependencies": {
+    "@kalikeefbiz/bh-contracts": "0.1.0",
+    "@kalikeefbiz/bh-core-services": "0.1.0",
+    "@kalikeefbiz/bh-tokens": "0.1.0",
+    "@kalikeefbiz/bh-ui": "0.1.0",
+    "@kalikeefbiz/bh-workspace": "0.1.0"
+  }
+}

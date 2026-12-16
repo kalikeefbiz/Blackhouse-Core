@@ -1,0 +1,13 @@
+{
+  "name": "@kalikeefbiz/bh-cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The bh command. Every command calls a function in @kalikeefbiz/bh-core-services.",
+  "type": "module",
+  "bin": { "bh": "./bin/bh.js" },
+  "exports": { ".": "./src/cli.ts" },
+  "dependencies": {
+    "@kalikeefbiz/bh-contracts": "0.1.0",
+    "@kalikeefbiz/bh-core-services": "0.1.0"
+  }
+}

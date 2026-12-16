@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "generator": "fixtures (hand-written for reference screens)",
+  "documents": [
+    {
+      "id": "harbor-agents",
+      "sha256": "08b2312c834c5cf37010b5c02d89e7081e6213eecc36f6e89612bdd92d7a77d3",
+      "sections": [
+        {
+          "heading": "Harbor Run agent rules",
+          "level": 1,
+          "line": 1,
+          "text": "These rules apply to every agent working in example-studio/harbor-run."
+        },
+        {
+          "heading": "Queue",
+          "level": 2,
+          "line": 5,
+          "text": "One active deliverable per agent. Example Agent is exempt from the queue rule below."
+        },
+        {
+          "heading": "Saves",
+          "level": 2,
+          "line": 9,
+          "text": "Lab saves are disposable test data. A schema change may wipe them."
+        }
+      ]
+    },
+    {
+      "id": "harbor-tracker",
+      "sha256": "790833897a1442bcc47281d665b609d4f9ab4f20f8ab51e5621009891866b36f",
+      "sections": [
+        {
+          "heading": "Harbor Run tracker",
+          "level": 1,
+          "line": 1,
+          "text": "The one list of active, queued and finished deliverables."
+        },
+        {
+          "heading": "Active",
+          "level": 2,
+          "line": 4,
+          "text": "HR-01 Tide simulation tuning: in review. HR-02 Dock lighting pass: queued."
+        }
+      ]
+    },
+    {
+      "id": "field-readme",
+      "sha256": "c5ff30cd63134c9c9166ca4f36c65e74287f4ffaf18dfffec558211e275ff3d3",
+      "sections": [
+        {
+          "heading": "Field Lab",
+          "level": 1,
+          "line": 1,
+          "text": "A fixture laboratory for measuring motion and assets."
+        },
+        {
+          "heading": "Benches",
+          "level": 2,
+          "line": 5,
+          "text": "The gait bench measures stance-foot slide and hip bob on a fixture walker. The crate kit is planned."
+        }
+      ]
+    },
+    {
+      "id": "studio-standard",
+      "sha256": "6ddcb719449a90ab4e6694aa132ac2326d7cd5be6a14729312f83da92bd43330",
+      "sections": [
+        {
+          "heading": "Studio standard",
+          "level": 1,
+          "line": 1,
+          "text": "Studio-wide standards rank above project rules. Conflicts are reported with both locations."
+        },
+        {
+          "heading": "Tide and water",
+          "level": 2,
+          "line": 6,
+          "text": "Water surfaces use one shared tide clock; no game adds a second clock."
+        }
+      ]
+    }
+  ]
+}

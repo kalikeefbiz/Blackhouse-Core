@@ -1,0 +1,16 @@
+{
+  "name": "@kalikeefbiz/bh-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Black House workspace shell: navigation, resizable panels, inspector, command palette and local preferences.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./workspace.css": "./src/workspace.css"
+  },
+  "sideEffects": ["*.css"],
+  "dependencies": {
+    "@kalikeefbiz/bh-tokens": "0.1.0",
+    "@kalikeefbiz/bh-ui": "0.1.0"
+  }
+}

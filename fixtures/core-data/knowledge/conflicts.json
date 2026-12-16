@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "conflicts": [
+    {
+      "id": "fixture-clock",
+      "topic": "How many clocks a game may run",
+      "scopes": [
+        "harbor-run",
+        "studio"
+      ],
+      "precedenceHint": "Studio-wide standards rank above project rules; Core reports both.",
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "Harbor Run runs a separate tide clock for the docks.",
+          "source": {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "docs/TRACKER.md",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              8,
+              8
+            ]
+          }
+        },
+        {
+          "level": "studio",
+          "excerpt": "Water surfaces use one shared tide clock; no game adds a second clock.",
+          "source": {
+            "type": "git",
+            "repository": "example-studio/site",
+            "path": "docs/STANDARD.md",
+            "commit": "3333333333333333333333333333333333333333",
+            "lines": [
+              7,
+              7
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

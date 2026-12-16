@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blackhouse-core.schemas/conflicts.schema.json",
+  "title": "Conflicts between sources, reported with both locations and never resolved by Core",
+  "type": "object",
+  "required": ["schemaVersion", "conflicts"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "topic", "scopes", "statements"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "topic": { "type": "string" },
+          "scopes": { "type": "array", "minItems": 1, "items": { "$ref": "common.schema.json#/$defs/id" } },
+          "precedenceHint": { "type": "string", "description": "Which level each statement sits at under docs/PRECEDENCE.md. Core does not pick a winner." },
+          "statements": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["level", "excerpt", "source"],
+              "additionalProperties": false,
+              "properties": {
+                "level": { "enum": ["studio", "project", "assignment"] },
+                "excerpt": { "type": "string", "description": "Verbatim text from the source." },
+                "source": { "$ref": "common.schema.json#/$defs/source" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

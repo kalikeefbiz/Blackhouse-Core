@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "documents": [
+    {
+      "id": "hh-agents",
+      "title": "Hood Hero Lab AGENTS.md",
+      "kind": "agents-rules",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "AGENTS.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      },
+      "note": "Opens with the owner directive exempting GPT-6.3 Astra: a project-level override."
+    },
+    {
+      "id": "hh-readme",
+      "title": "Hood Hero Lab README",
+      "kind": "architecture",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "README.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-canon-bible",
+      "title": "Hood Hero Canon Bible",
+      "kind": "canon",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/CANON_BIBLE.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-integration-map",
+      "title": "Season 1 production tracker",
+      "kind": "tracker",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/INTEGRATION_MAP.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-bhwe-0-1-integration",
+      "title": "BHWE 0.1 foundation integration",
+      "kind": "architecture",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/BHWE_0_1_INTEGRATION.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-bhwe-phase1-canon-alignment",
+      "title": "BHWE phase 1 canon alignment",
+      "kind": "architecture",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/BHWE_PHASE1_CANON_ALIGNMENT.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-bhwe-phase2-gameplay-integration",
+      "title": "BHWE phase 2 gameplay integration",
+      "kind": "architecture",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/BHWE_PHASE2_GAMEPLAY_INTEGRATION.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-syndicate-systems",
+      "title": "Syndicate systems: implemented rules and architecture",
+      "kind": "architecture",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/SYNDICATE_SYSTEMS.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-main-audit-2026-12-15",
+      "title": "Main branch audit, 2026-12-15",
+      "kind": "defect-log",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/audits/MAIN_AUDIT_2026-12-15.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-environment-defect-register",
+      "title": "Environment defect register",
+      "kind": "defect-log",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/environment/DEFECT_REGISTER.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      }
+    },
+    {
+      "id": "hh-humanoid-skeleton-standard",
+      "title": "Humanoid skeleton standard (Hood Hero)",
+      "kind": "standard",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/character-foundation/HUMANOID_SKELETON_STANDARD.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+      },
+      "note": "A Hood Hero project standard. Studio decision 2026-12-14: humanoid_v1 is experimental and gets no special status (see conflict humanoid-standard)."
+    },
+    {
+      "id": "hood-hero-frozen-readme",
+      "title": "Hood Hero (frozen repository) README",
+      "kind": "architecture",
+      "scope": "hood-hero",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero",
+        "path": "README.md",
+        "commit": "3ba5676d8d58e879e82e0acb535ea587f9b49696"
+      },
+      "note": "kalikeefbiz/Hood-Hero is frozen."
+    },
+    {
+      "id": "bhlab-readme",
+      "title": "BH Lab README",
+      "kind": "architecture",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "README.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-architecture",
+      "title": "BH Lab architecture",
+      "kind": "architecture",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/ARCHITECTURE.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-character-lab",
+      "title": "Character Lab",
+      "kind": "spec",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/CHARACTER_LAB.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-design-system",
+      "title": "BH Lab design system",
+      "kind": "standard",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/DESIGN_SYSTEM.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-integration",
+      "title": "Bringing a project's subjects into BH Lab",
+      "kind": "spec",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/INTEGRATION.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-motion",
+      "title": "Motion Lab",
+      "kind": "spec",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/MOTION.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-motion-ii",
+      "title": "Motion Lab II",
+      "kind": "spec",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/MOTION-II.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-motion-iii",
+      "title": "Motion Lab III: the human standard",
+      "kind": "spec",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/MOTION-III.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-motion-iii-milestones",
+      "title": "Motion Lab III milestones",
+      "kind": "spec",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/MOTION-III-MILESTONES.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-testing",
+      "title": "BH Lab testing",
+      "kind": "standard",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/TESTING.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-heartwell-readme",
+      "title": "Heartwell kit README",
+      "kind": "spec",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "heartwell/README.md",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+      }
+    },
+    {
+      "id": "bhlab-kinesis",
+      "title": "KINESIS: real-time human character technology",
+      "kind": "spec",
+      "scope": "bhlab",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/BHLab",
+        "path": "docs/KINESIS.md",
+        "commit": "28a46c340de5e9085b0b20ab3580057d286a1074",
+        "branch": "antigravity/character-kinesis"
+      },
+      "note": "Branch only; not on BHLab main."
+    },
+    {
+      "id": "av-readme",
+      "title": "Almond Valley README",
+      "kind": "architecture",
+      "scope": "almond-valley",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Almond-Valley",
+        "path": "README.md",
+        "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+      }
+    },
+    {
+      "id": "av-art-direction",
+      "title": "Almond Valley art direction",
+      "kind": "spec",
+      "scope": "almond-valley",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Almond-Valley",
+        "path": "docs/ART_DIRECTION.md",
+        "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+      }
+    },
+    {
+      "id": "av-blender-architecture",
+      "title": "Almond Valley Blender architecture",
+      "kind": "spec",
+      "scope": "almond-valley",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Almond-Valley",
+        "path": "docs/BLENDER_ARCHITECTURE.md",
+        "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+      }
+    },
+    {
+      "id": "av-heartwell-model",
+      "title": "Heartwell model",
+      "kind": "spec",
+      "scope": "almond-valley",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Almond-Valley",
+        "path": "docs/HEARTWELL_MODEL.md",
+        "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+      }
+    },
+    {
+      "id": "av-overnight-checkpoint",
+      "title": "Overnight checkpoint",
+      "kind": "spec",
+      "scope": "almond-valley",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Almond-Valley",
+        "path": "docs/OVERNIGHT_CHECKPOINT.md",
+        "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+      }
+    },
+    {
+      "id": "av-settler-models",
+      "title": "Settler models",
+      "kind": "spec",
+      "scope": "almond-valley",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Almond-Valley",
+        "path": "docs/SETTLER_MODELS.md",
+        "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+      }
+    },
+    {
+      "id": "crownfall-readme",
+      "title": "Crownfall Arena: production Unity M0",
+      "kind": "architecture",
+      "scope": "crownfall-arena",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+        "path": "README.md",
+        "commit": "7fdec11f62a87c6e8786b2a017fc2c6e0b9919e3"
+      }
+    },
+    {
+      "id": "crownfall-playcanvas-readme",
+      "title": "Crownfall Arena: playable PlayCanvas 3v3",
+      "kind": "architecture",
+      "scope": "crownfall-arena",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+        "path": "PlayCanvas/README.md",
+        "commit": "5eda5b34f34d05ece4fb3624fef5fd8bbefbc4e9",
+        "branch": "playcanvas-port"
+      }
+    },
+    {
+      "id": "toolkit-v1-scope-decisions",
+      "title": "Asset Production Toolkit V1 scope: decisions (owner, 2026-12-14)",
+      "kind": "spec",
+      "scope": "studio",
+      "source": {
+        "type": "external",
+        "url": "https://claude.ai/artifact/MewaMBABqEt4B5BkMJPkHx",
+        "title": "Black House Asset Production Toolkit: V1 scope",
+        "revision": "30"
+      },
+      "contentFile": "knowledge/external/toolkit-v1-scope-decisions.md",
+      "note": "The link and the decisions as given; the scope document itself stays authoritative."
+    }
+  ]
+}

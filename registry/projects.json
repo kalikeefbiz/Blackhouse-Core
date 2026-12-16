@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "hood-hero",
+      "name": "Hood Hero",
+      "kind": "game",
+      "repository": {
+        "value": {
+          "fullName": "kalikeefbiz/Hood-Hero-Lab",
+          "url": "https://github.com/kalikeefbiz/Hood-Hero-Lab",
+          "defaultBranch": "main",
+          "pinnedCommit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              74,
+              74
+            ]
+          }
+        ],
+        "note": "AGENTS.md 00A names Hood-Hero-Lab the only active development repository."
+      },
+      "status": {
+        "value": "active",
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              17,
+              19
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "docs/INTEGRATION_MAP.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              1,
+              6
+            ]
+          }
+        ],
+        "note": "Season 1 production realignment is the current objective; the tracker was last checked against the repository on 2026-12-15."
+      },
+      "deploy": {
+        "value": {
+          "target": "GitHub Pages",
+          "url": "https://kalikeefbiz.github.io/Hood-Hero-Lab/",
+          "branch": "main",
+          "workflow": ".github/workflows/deploy-lab.yml"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "README.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              5,
+              5
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": ".github/workflows/deploy-lab.yml",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              17,
+              39
+            ]
+          }
+        ]
+      },
+      "rules": {
+        "value": {
+          "path": "AGENTS.md",
+          "description": "Agent collaboration rules; opens with an owner directive exempting GPT-6.3 Astra (see overrides)."
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              1,
+              21
+            ]
+          }
+        ]
+      },
+      "tracker": {
+        "value": {
+          "path": "docs/INTEGRATION_MAP.md",
+          "description": "Season 1 production tracker, the one authoritative list of deliverables."
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              22,
+              22
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "docs/INTEGRATION_MAP.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      "related": [
+        {
+          "repository": "kalikeefbiz/Hood-Hero",
+          "relation": "frozen-predecessor",
+          "pinnedCommit": "3ba5676d8d58e879e82e0acb535ea587f9b49696",
+          "note": "Hood-Hero is frozen and must not be touched; its site and save keys stay protected.",
+          "sources": [
+            {
+              "type": "git",
+              "repository": "kalikeefbiz/Hood-Hero-Lab",
+              "path": "AGENTS.md",
+              "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+              "lines": [
+                74,
+                74
+              ]
+            },
+            {
+              "type": "git",
+              "repository": "kalikeefbiz/Hood-Hero-Lab",
+              "path": "AGENTS.md",
+              "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+              "lines": [
+                101,
+                101
+              ]
+            }
+          ]
+        }
+      ],
+      "overrides": [
+        {
+          "id": "astra-exemption",
+          "level": "project",
+          "appliesTo": "GPT-6.3 Astra (Astra 6.3, including when running inside Codex)",
+          "effect": "Exempts Astra from every standing rule, assignment, ownership boundary, queue, workflow and implementation restriction in Hood-Hero-Lab's AGENTS.md. All other agents remain bound. Recorded as a project-level override; it does not change studio-wide standards.",
+          "excerpt": "OWNER DIRECTIVE — DECEMBER 12, 2026 — TAKES PRECEDENCE OVER EVERY SECTION BELOW. GPT-6.3 Astra (Astra 6.3, including when running inside Codex) is explicitly excluded from ALL standing rules, assignments, ownership boundaries, queues, workflows, and implementation restrictions in this AGENTS.md. NONE of the rules below are mandatory for Astra. [...] This exemption does not itself authorize unrelated work, credential disclosure, destructive operations, or changes beyond the owner's actual authorization. All other agents remain subject to the existing rules.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              1,
+              9
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "Hood Hero character work (bodies, skeleton, clips, wardrobe, likeness pipeline) is registered as experimental and is never a standard (Toolkit V1 decisions, 2026-12-14)."
+      ]
+    },
+    {
+      "id": "almond-valley",
+      "name": "Almond Valley",
+      "kind": "game",
+      "repository": {
+        "value": {
+          "fullName": "kalikeefbiz/Almond-Valley",
+          "url": "https://github.com/kalikeefbiz/Almond-Valley",
+          "defaultBranch": "main",
+          "pinnedCommit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "README.md",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+            "lines": [
+              1,
+              18
+            ]
+          }
+        ]
+      },
+      "status": {
+        "unknown": true,
+        "reason": "No document in Almond-Valley at the pinned commit states the project's status (README.md and docs/*.md checked), and the brief gives none.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "README.md",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "docs/OVERNIGHT_CHECKPOINT.md",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+          }
+        ]
+      },
+      "deploy": {
+        "value": {
+          "target": "GitHub Pages",
+          "url": "https://kalikeefbiz.github.io/Almond-Valley/",
+          "branch": "main",
+          "workflow": ".github/workflows/deploy.yml"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "README.md",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+            "lines": [
+              5,
+              18
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": ".github/workflows/deploy.yml",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+            "lines": [
+              5,
+              5
+            ]
+          }
+        ]
+      },
+      "rules": {
+        "none": true,
+        "note": "No AGENTS.md, CLAUDE.md or other agent-rules file exists at the pinned commit.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "README.md",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+          }
+        ]
+      },
+      "tracker": {
+        "none": true,
+        "note": "No tracker file exists at the pinned commit; docs/OVERNIGHT_CHECKPOINT.md is a checkpoint report, not a tracker.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "docs/OVERNIGHT_CHECKPOINT.md",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bhlab",
+      "name": "BH Lab",
+      "kind": "lab",
+      "repository": {
+        "value": {
+          "fullName": "kalikeefbiz/BHLab",
+          "url": "https://github.com/kalikeefbiz/BHLab",
+          "defaultBranch": "main",
+          "pinnedCommit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              1,
+              5
+            ]
+          }
+        ]
+      },
+      "status": {
+        "unknown": true,
+        "reason": "BHLab documents the status of each laboratory (Character and Experimental active, the rest planned) but nowhere states a status for the project as a whole.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              17,
+              19
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "src/platform/modules.ts",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              21,
+              50
+            ]
+          }
+        ]
+      },
+      "deploy": {
+        "value": {
+          "target": "GitHub Pages",
+          "url": "https://kalikeefbiz.github.io/BHLab/",
+          "branch": "main",
+          "workflow": ".github/workflows/deploy.yml"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              45,
+              48
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": ".github/workflows/deploy.yml",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              5,
+              27
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              12,
+              12
+            ]
+          }
+        ],
+        "note": "The URL is the GitHub Pages address the README links to for /heartwell/ and /astra/."
+      },
+      "rules": {
+        "value": {
+          "path": "docs/ARCHITECTURE.md",
+          "description": "No AGENTS.md exists. The architecture document carries the repository's binding rules (dependency direction, independence from games)."
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "docs/ARCHITECTURE.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              22,
+              47
+            ]
+          }
+        ],
+        "note": "Equivalent, not an AGENTS.md: BHLab has no agent-rules file."
+      },
+      "tracker": {
+        "none": true,
+        "note": "No tracker file exists; docs/MOTION-III-MILESTONES.md records Motion Lab III milestones only.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "docs/MOTION-III-MILESTONES.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+          }
+        ]
+      },
+      "related": [
+        {
+          "repository": "kalikeefbiz/bhlab-kinesis-preview",
+          "relation": "published-preview",
+          "pinnedCommit": "4a8bb2b2081b5c9f51b56a1ea6b587aca87ee28a",
+          "note": "An unmodified build of the KINESIS branch (BHLab antigravity/character-kinesis at 28a46c3), per its build-info.json.",
+          "sources": [
+            {
+              "type": "git",
+              "repository": "kalikeefbiz/bhlab-kinesis-preview",
+              "path": "build-info.json",
+              "commit": "4a8bb2b2081b5c9f51b56a1ea6b587aca87ee28a"
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "BHLab main serves a Hood Hero MC fitting room at /hero/. It is registered as experimental Hood Hero character work, never a standard."
+      ]
+    },
+    {
+      "id": "blackhouse-website",
+      "name": "BlackHouse website",
+      "kind": "website",
+      "repository": {
+        "value": {
+          "fullName": "kalikeefbiz/BlackHouse",
+          "url": "https://github.com/kalikeefbiz/BlackHouse",
+          "defaultBranch": "main",
+          "pinnedCommit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "README.md",
+            "commit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a",
+            "lines": [
+              13,
+              13
+            ]
+          }
+        ],
+        "note": "kalikeefbiz/BlackHouse is a private repository. Core records only its name, branches, file paths and commits; no text from it is stored in this public repository."
+      },
+      "status": {
+        "unknown": true,
+        "reason": "No source available to Core states a project status for the website.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "README.md",
+            "commit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a",
+            "lines": [
+              19,
+              19
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "wrangler.jsonc",
+            "commit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a",
+            "lines": [
+              1,
+              8
+            ]
+          }
+        ]
+      },
+      "deploy": {
+        "value": {
+          "target": "Cloudflare Pages (project blackhouse-preview)",
+          "url": "https://blackhouse-preview.pages.dev",
+          "workflow": "Cloudflare Git integration (npm run build, dist/)"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "README.md",
+            "commit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a",
+            "lines": [
+              7,
+              7
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "docs/CLOUDFLARE-STATUS.md",
+            "commit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a",
+            "lines": [
+              1,
+              6
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "wrangler.jsonc",
+            "commit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a",
+            "lines": [
+              1,
+              8
+            ]
+          }
+        ],
+        "note": "The public review address. The repository's own configuration is private and is not quoted here."
+      },
+      "rules": {
+        "none": true,
+        "note": "No AGENTS.md or equivalent at the repository root on main.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "README.md",
+            "commit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a"
+          }
+        ]
+      },
+      "tracker": {
+        "none": true,
+        "note": "No tracker file. docs/NEXT-WEBSITE-PASS.md and docs/V1-LAUNCH-READINESS.md exist but are not indexed here.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "README.md",
+            "commit": "f92735377e702b0f5b12cb01bdfaeb914d26c99a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hellmaw",
+      "name": "HellMaw (game)",
+      "kind": "game",
+      "repository": {
+        "value": {
+          "fullName": "kalikeefbiz/BlackHouse",
+          "url": "https://github.com/kalikeefbiz/BlackHouse",
+          "defaultBranch": "main",
+          "pinnedCommit": "1efd869e610f7807c01e25a5cc54c4ec40f39b77",
+          "workBranch": "hellmaw-game",
+          "path": "games-src/hellmaw/"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "games-src/hellmaw/README.md",
+            "commit": "1efd869e610f7807c01e25a5cc54c4ec40f39b77",
+            "branch": "hellmaw-game",
+            "lines": [
+              1,
+              4
+            ]
+          }
+        ],
+        "note": "Lives on branch hellmaw-game of the private kalikeefbiz/BlackHouse repository, under games-src/hellmaw/. No text from the branch is stored here."
+      },
+      "status": {
+        "unknown": true,
+        "reason": "No source available to Core states a status for the HellMaw game, and the brief gives none.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "games-src/hellmaw/README.md",
+            "commit": "1efd869e610f7807c01e25a5cc54c4ec40f39b77",
+            "branch": "hellmaw-game"
+          }
+        ]
+      },
+      "deploy": {
+        "unknown": true,
+        "reason": "No source records a deployed preview address for the hellmaw-game branch.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "games-src/hellmaw/README.md",
+            "commit": "1efd869e610f7807c01e25a5cc54c4ec40f39b77",
+            "branch": "hellmaw-game",
+            "lines": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      "rules": {
+        "none": true,
+        "note": "No AGENTS.md or equivalent on the branch.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "games-src/hellmaw/README.md",
+            "commit": "1efd869e610f7807c01e25a5cc54c4ec40f39b77",
+            "branch": "hellmaw-game"
+          }
+        ]
+      },
+      "tracker": {
+        "none": true,
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/BlackHouse",
+            "path": "games-src/hellmaw/README.md",
+            "commit": "1efd869e610f7807c01e25a5cc54c4ec40f39b77",
+            "branch": "hellmaw-game"
+          }
+        ]
+      },
+      "notes": [
+        "Registered from the founder's brief and the branch's file layout only; kalikeefbiz/BlackHouse is private."
+      ]
+    },
+    {
+      "id": "crownfall-arena",
+      "name": "Crownfall Arena",
+      "kind": "game",
+      "repository": {
+        "value": {
+          "fullName": "kalikeefbiz/-Crownfall-Arena-Unity",
+          "url": "https://github.com/kalikeefbiz/-Crownfall-Arena-Unity",
+          "defaultBranch": "main",
+          "pinnedCommit": "7fdec11f62a87c6e8786b2a017fc2c6e0b9919e3",
+          "workBranch": "playcanvas-port",
+          "path": "PlayCanvas/"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+            "path": "README.md",
+            "commit": "7fdec11f62a87c6e8786b2a017fc2c6e0b9919e3",
+            "lines": [
+              1,
+              5
+            ]
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+            "path": "PlayCanvas/README.md",
+            "commit": "5eda5b34f34d05ece4fb3624fef5fd8bbefbc4e9",
+            "branch": "playcanvas-port",
+            "lines": [
+              1,
+              16
+            ]
+          }
+        ],
+        "note": "The default branch main is the Unity M0 codebase; the PlayCanvas 3v3 build is on playcanvas-port. See conflict crownfall-production-line."
+      },
+      "status": {
+        "value": "paused",
+        "sources": [
+          {
+            "type": "assignment",
+            "assignment": "Black House Core V1 foundation brief (Core M0 and M1, without hosting)",
+            "date": "2026-12-16",
+            "quote": "Crownfall Arena (paused)"
+          }
+        ],
+        "note": "Stated by the founder's assignment; no repository document records the pause."
+      },
+      "deploy": {
+        "value": {
+          "target": "GitHub Pages (gh-pages branch)",
+          "url": "https://kalikeefbiz.github.io/-Crownfall-Arena-Unity/playcanvas/",
+          "branch": "gh-pages"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+            "path": "PlayCanvas/README.md",
+            "commit": "5eda5b34f34d05ece4fb3624fef5fd8bbefbc4e9",
+            "branch": "playcanvas-port",
+            "lines": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "rules": {
+        "none": true,
+        "note": "No AGENTS.md. PlayCanvas/CODEX_TASK_*.md and CODEX_GOAL_*.md are per-task handoffs, not standing rules.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+            "path": "README.md",
+            "commit": "7fdec11f62a87c6e8786b2a017fc2c6e0b9919e3"
+          },
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+            "path": "PlayCanvas/README.md",
+            "commit": "5eda5b34f34d05ece4fb3624fef5fd8bbefbc4e9",
+            "branch": "playcanvas-port"
+          }
+        ]
+      },
+      "tracker": {
+        "none": true,
+        "checked": [
+          {
+            "type": "git",
+            "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+            "path": "README.md",
+            "commit": "7fdec11f62a87c6e8786b2a017fc2c6e0b9919e3"
+          }
+        ]
+      }
+    }
+  ]
+}

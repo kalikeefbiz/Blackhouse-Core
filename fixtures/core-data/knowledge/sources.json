@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "documents": [
+    {
+      "id": "harbor-agents",
+      "title": "Harbor Run AGENTS.md",
+      "kind": "agents-rules",
+      "scope": "harbor-run",
+      "source": {
+        "type": "git",
+        "repository": "example-studio/harbor-run",
+        "path": "AGENTS.md",
+        "commit": "1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "id": "harbor-tracker",
+      "title": "Harbor Run tracker",
+      "kind": "tracker",
+      "scope": "harbor-run",
+      "source": {
+        "type": "git",
+        "repository": "example-studio/harbor-run",
+        "path": "docs/TRACKER.md",
+        "commit": "1111111111111111111111111111111111111111"
+      }
+    },
+    {
+      "id": "field-readme",
+      "title": "Field Lab README",
+      "kind": "architecture",
+      "scope": "field-lab",
+      "source": {
+        "type": "git",
+        "repository": "example-studio/field-lab",
+        "path": "README.md",
+        "commit": "2222222222222222222222222222222222222222"
+      }
+    },
+    {
+      "id": "studio-standard",
+      "title": "Fixture studio standard",
+      "kind": "standard",
+      "scope": "studio",
+      "source": {
+        "type": "git",
+        "repository": "example-studio/site",
+        "path": "docs/STANDARD.md",
+        "commit": "3333333333333333333333333333333333333333"
+      }
+    }
+  ]
+}

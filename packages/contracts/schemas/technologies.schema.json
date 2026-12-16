@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blackhouse-core.schemas/technologies.schema.json",
+  "title": "Black House technology registry",
+  "type": "object",
+  "required": ["schemaVersion", "technologies"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "technologies": { "type": "array", "items": { "$ref": "#/$defs/technology" } }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["statement", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "statement": { "type": "string", "minLength": 1 },
+        "source": { "$ref": "common.schema.json#/$defs/source" }
+      }
+    },
+    "technology": {
+      "type": "object",
+      "required": ["id", "name", "location", "status", "ownerProject", "usedBy", "evidence"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/id" },
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "location": {
+          "type": "object",
+          "required": ["repository", "branch", "path", "commit", "present"],
+          "additionalProperties": false,
+          "properties": {
+            "repository": { "$ref": "common.schema.json#/$defs/repository" },
+            "branch": { "type": "string" },
+            "path": { "type": "string" },
+            "commit": { "$ref": "common.schema.json#/$defs/commit" },
+            "present": { "type": "boolean", "description": "Whether the path exists at the pinned commit." },
+            "route": { "type": "string" }
+          }
+        },
+        "status": { "enum": ["production", "experimental", "planned"] },
+        "statusInSource": { "type": "string", "description": "The status word the owning repository itself uses, verbatim, when it has one." },
+        "ownerProject": { "$ref": "common.schema.json#/$defs/id" },
+        "usedBy": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" } },
+        "area": { "enum": ["lab", "toolkit", "world-engine", "assets"], "description": "The workspace destination this technology belongs to." },
+        "neverStandard": { "type": "boolean", "description": "Hood Hero character work: never a standard, baseline or reference." },
+        "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/evidence" } },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

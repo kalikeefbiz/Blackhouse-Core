@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blackhouse-core.schemas/projects.schema.json",
+  "title": "Black House project registry",
+  "type": "object",
+  "required": ["schemaVersion", "projects"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "projects": { "type": "array", "items": { "$ref": "#/$defs/project" } }
+  },
+  "$defs": {
+    "known": {
+      "type": "object",
+      "required": ["value", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "value": {},
+        "sources": { "type": "array", "minItems": 1, "items": { "$ref": "common.schema.json#/$defs/source" } },
+        "note": { "type": "string" }
+      }
+    },
+    "fact": {
+      "oneOf": [
+        { "$ref": "#/$defs/known" },
+        { "$ref": "common.schema.json#/$defs/unknown" },
+        { "$ref": "common.schema.json#/$defs/none" }
+      ]
+    },
+    "repositoryValue": {
+      "type": "object",
+      "required": ["fullName", "url", "defaultBranch"],
+      "additionalProperties": false,
+      "properties": {
+        "fullName": { "$ref": "common.schema.json#/$defs/repository" },
+        "url": { "type": "string", "pattern": "^https://github\\.com/" },
+        "defaultBranch": { "type": "string" },
+        "workBranch": { "type": "string" },
+        "path": { "type": "string" },
+        "pinnedCommit": { "$ref": "common.schema.json#/$defs/commit" }
+      }
+    },
+    "deployValue": {
+      "type": "object",
+      "required": ["target"],
+      "additionalProperties": false,
+      "properties": {
+        "target": { "type": "string" },
+        "url": { "type": "string", "pattern": "^https://" },
+        "branch": { "type": "string" },
+        "workflow": { "type": "string" }
+      }
+    },
+    "fileValue": {
+      "type": "object",
+      "required": ["path"],
+      "additionalProperties": false,
+      "properties": { "path": { "type": "string" }, "description": { "type": "string" } }
+    },
+    "override": {
+      "type": "object",
+      "required": ["id", "level", "appliesTo", "effect", "excerpt", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/id" },
+        "level": { "enum": ["studio", "project", "assignment"] },
+        "appliesTo": { "type": "string" },
+        "effect": { "type": "string" },
+        "excerpt": { "type": "string", "description": "Verbatim text from the source." },
+        "source": { "$ref": "common.schema.json#/$defs/gitSource" }
+      }
+    },
+    "related": {
+      "type": "object",
+      "required": ["repository", "relation", "sources"],
+      "additionalProperties": false,
+      "properties": {
+        "repository": { "$ref": "common.schema.json#/$defs/repository" },
+        "relation": { "enum": ["frozen-predecessor", "published-preview", "reference"] },
+        "note": { "type": "string" },
+        "pinnedCommit": { "$ref": "common.schema.json#/$defs/commit" },
+        "sources": { "type": "array", "minItems": 1, "items": { "$ref": "common.schema.json#/$defs/source" } }
+      }
+    },
+    "project": {
+      "type": "object",
+      "required": ["id", "name", "kind", "repository", "status", "deploy", "rules", "tracker"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/id" },
+        "name": { "type": "string" },
+        "kind": { "enum": ["game", "lab", "website"] },
+        "repository": {
+          "allOf": [{ "$ref": "#/$defs/fact" }],
+          "if": { "type": "object", "required": ["value"] },
+          "then": { "type": "object", "properties": { "value": { "$ref": "#/$defs/repositoryValue" } } }
+        },
+        "status": {
+          "allOf": [{ "$ref": "#/$defs/fact" }],
+          "if": { "type": "object", "required": ["value"] },
+          "then": { "type": "object", "properties": { "value": { "enum": ["active", "paused", "frozen"] } } }
+        },
+        "deploy": {
+          "allOf": [{ "$ref": "#/$defs/fact" }],
+          "if": { "type": "object", "required": ["value"] },
+          "then": { "type": "object", "properties": { "value": { "$ref": "#/$defs/deployValue" } } }
+        },
+        "rules": {
+          "allOf": [{ "$ref": "#/$defs/fact" }],
+          "if": { "type": "object", "required": ["value"] },
+          "then": { "type": "object", "properties": { "value": { "$ref": "#/$defs/fileValue" } } }
+        },
+        "tracker": {
+          "allOf": [{ "$ref": "#/$defs/fact" }],
+          "if": { "type": "object", "required": ["value"] },
+          "then": { "type": "object", "properties": { "value": { "$ref": "#/$defs/fileValue" } } }
+        },
+        "related": { "type": "array", "items": { "$ref": "#/$defs/related" } },
+        "overrides": { "type": "array", "items": { "$ref": "#/$defs/override" } },
+        "notes": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

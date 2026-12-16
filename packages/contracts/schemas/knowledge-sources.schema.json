@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blackhouse-core.schemas/knowledge-sources.schema.json",
+  "title": "Knowledge index: the documents indexed",
+  "type": "object",
+  "required": ["schemaVersion", "documents"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "documents": { "type": "array", "items": { "$ref": "#/$defs/document" } }
+  },
+  "$defs": {
+    "kind": { "enum": ["agents-rules", "canon", "architecture", "standard", "handoff", "tracker", "defect-log", "spec"] },
+    "document": {
+      "type": "object",
+      "required": ["id", "title", "kind", "scope", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/id" },
+        "title": { "type": "string" },
+        "kind": { "$ref": "#/$defs/kind" },
+        "scope": { "$ref": "common.schema.json#/$defs/id", "description": "\"studio\" or a project id." },
+        "source": {
+          "oneOf": [
+            { "$ref": "common.schema.json#/$defs/gitSource" },
+            { "$ref": "common.schema.json#/$defs/externalSource" }
+          ]
+        },
+        "contentFile": { "type": "string", "description": "For an external document: the repository file holding its text as given." },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

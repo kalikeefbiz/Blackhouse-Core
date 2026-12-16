@@ -1,0 +1,110 @@
+/*
+ * Black House Industrial: the design tokens of every Black House Core surface (docs/DESIGN_SYSTEM.md).
+ * Derived from BH Lab's tokens (scale, spacing, type sizes, shape, motion, layout kept) with the Industrial
+ * palette in place of BH Lab's. src/index.ts exports the same values; a test keeps the two identical.
+ *
+ * Accents carry meaning. Brass is the selection, focus and the one primary action in view. Operational and
+ * Critical are status only. Everything else is Obsidian, Graphite, Carbon, Alloy and Ivory.
+ */
+:root {
+  color-scheme: dark;
+
+  /* The Industrial palette. */
+  --bh-obsidian: #101010;
+  --bh-graphite: #191919;
+  --bh-carbon: #242424;
+  --bh-alloy: #353535;
+  --bh-ivory: #ece6da;
+  --bh-brass: #b2a18a;
+  --bh-operational: #739480;
+  --bh-critical: #a65b50;
+
+  /* Surfaces, darkest to lightest. */
+  --bh-black: #101010;
+  --bh-surface-0: #101010;
+  --bh-surface-1: #191919;
+  --bh-surface-2: #242424;
+  --bh-surface-3: #2c2c2c;
+  --bh-surface-4: #353535;
+  --bh-scrim: rgb(16 16 16 / 0.72);
+
+  /* Lines. */
+  --bh-line: #262626;
+  --bh-line-strong: #353535;
+  --bh-line-faint: rgb(236 230 218 / 0.06);
+
+  /* Type colour: Ivory and its quieter steps. */
+  --bh-text: #ece6da;
+  --bh-text-2: #b7b1a6;
+  --bh-text-3: #8a857c;
+  --bh-text-4: #615d57;
+
+  /* Brass: selection, focus, the one primary action. */
+  --bh-brass-strong: #c8b9a3;
+  --bh-brass-ink: #15130f;
+  --bh-brass-wash: rgb(178 161 138 / 0.12);
+  --bh-brass-line: rgb(178 161 138 / 0.5);
+
+  /* Status lamps: indicators, never decoration. */
+  --bh-operational-text: #9dbba8;
+  --bh-operational-wash: rgb(115 148 128 / 0.14);
+  --bh-critical-text: #d39a90;
+  --bh-critical-wash: rgb(166 91 80 / 0.16);
+
+  /* Type. */
+  --bh-font: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bh-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --bh-fs-micro: 10.5px;
+  --bh-fs-xs: 11.5px;
+  --bh-fs-sm: 12.5px;
+  --bh-fs-md: 14px;
+  --bh-fs-lg: 17px;
+  --bh-fs-xl: 22px;
+  --bh-tracking-caps: 0.14em;
+  --bh-tracking-tight: -0.015em;
+
+  /* Space: a 4 px grid. */
+  --bh-1: 4px;
+  --bh-2: 8px;
+  --bh-3: 12px;
+  --bh-4: 16px;
+  --bh-5: 20px;
+  --bh-6: 24px;
+  --bh-8: 32px;
+  --bh-10: 40px;
+  --bh-12: 48px;
+
+  /* Shape: near-square. */
+  --bh-radius-sm: 2px;
+  --bh-radius: 3px;
+  --bh-radius-lg: 5px;
+
+  /* Elevation: only for surfaces that float over others (palette, slide-over). */
+  --bh-shadow: 0 12px 32px rgb(0 0 0 / 0.45);
+
+  /* Motion. */
+  --bh-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --bh-fast: 120ms;
+  --bh-med: 220ms;
+  --bh-slow: 360ms;
+
+  /* Layout. */
+  --bh-bar-h: 48px;
+  --bh-touch: 44px;
+  --bh-control-h: 32px;
+  --bh-nav-w: 224px;
+  --bh-nav-w-collapsed: 52px;
+  --bh-inspector-w: 368px;
+  --bh-safe-top: env(safe-area-inset-top, 0px);
+  --bh-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --bh-safe-left: env(safe-area-inset-left, 0px);
+  --bh-safe-right: env(safe-area-inset-right, 0px);
+}
+
+@media (pointer: coarse) {
+  :root { --bh-control-h: var(--bh-touch); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --bh-fast: 0ms; --bh-med: 0ms; --bh-slow: 0ms; }
+}

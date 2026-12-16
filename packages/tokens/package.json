@@ -1,0 +1,12 @@
+{
+  "name": "@kalikeefbiz/bh-tokens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Black House Industrial design tokens: CSS custom properties and a TypeScript export of the same values.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tokens.css": "./src/tokens.css"
+  },
+  "sideEffects": ["*.css"]
+}

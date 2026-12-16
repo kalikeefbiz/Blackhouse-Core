@@ -1,0 +1,18 @@
+{
+  "name": "@kalikeefbiz/bh-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Black House components built only from @kalikeefbiz/bh-tokens: buttons, fields, panels, readouts, tags, states, icons.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./components.css": "./src/components.css",
+    "./fonts": "./src/fonts.ts"
+  },
+  "sideEffects": ["*.css", "./src/fonts.ts"],
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@kalikeefbiz/bh-tokens": "0.1.0"
+  }
+}

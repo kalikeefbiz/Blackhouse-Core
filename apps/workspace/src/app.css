@@ -1,0 +1,16 @@
+/* App-level composition on top of the workspace shell. Tokens only. */
+.bh-facts dd .src { margin-top: 2px; }
+.bh-facts dd .note, .bh-facts dd .why { display: block; margin-top: 2px; font-family: var(--bh-font); font-size: var(--bh-fs-xs); color: var(--bh-text-3); }
+.bh-facts dd a { color: var(--bh-text-2); }
+.bh-inspection.compact .bh-section { padding: var(--bh-3) var(--bh-4); }
+.bh-override, .bh-conflict, .bh-evidence { display: grid; gap: var(--bh-2); }
+.bh-conflict { padding-top: var(--bh-2); border-top: 1px solid var(--bh-line-faint); }
+.bh-conflict .stmt { display: grid; gap: var(--bh-1); }
+.bh-tech { display: grid; gap: var(--bh-1); padding: var(--bh-2) 0; }
+.bh-inspection .bh-list > li > .bh-tech { padding-left: 0; }
+.bh-source-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--bh-mono); font-size: var(--bh-fs-xs); line-height: 1.55; color: var(--bh-text-2); }
+.bh-inline-detail { border-top: 1px solid var(--bh-line); background: var(--bh-surface-0); }
+.bh-back { justify-self: start; padding-left: 0; }
+.bh-studio .bh-prose { color: var(--bh-text); font-size: var(--bh-fs-md); }
+a.bh-mono { color: var(--bh-text-3); text-decoration: none; overflow-wrap: anywhere; }
+a.bh-mono:hover { color: var(--bh-text); text-decoration: underline; }

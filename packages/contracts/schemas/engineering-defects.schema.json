@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blackhouse-core.schemas/engineering-defects.schema.json",
+  "title": "Engineering defect ledger",
+  "type": "object",
+  "required": ["schemaVersion", "defects"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "defects": { "type": "array", "items": { "$ref": "#/$defs/defect" } }
+  },
+  "$defs": {
+    "textOrUnknown": {
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        { "$ref": "common.schema.json#/$defs/unknown" }
+      ]
+    },
+    "defect": {
+      "type": "object",
+      "required": ["id", "project", "title", "detection", "evidence", "cause", "resolution", "regressionCase", "status", "observation", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^ENG-\\d{4}$" },
+        "project": { "$ref": "common.schema.json#/$defs/id" },
+        "title": { "type": "string", "minLength": 3 },
+        "detection": { "enum": ["automated", "manual", "agent-reported"] },
+        "evidence": { "type": "string", "minLength": 1, "description": "A repository path or a link." },
+        "cause": { "$ref": "#/$defs/textOrUnknown" },
+        "resolution": {
+          "oneOf": [
+            { "type": "string", "minLength": 1 },
+            { "type": "null" },
+            { "$ref": "common.schema.json#/$defs/unknown" }
+          ]
+        },
+        "regressionCase": { "oneOf": [{ "type": "string", "minLength": 1 }, { "type": "null" }] },
+        "status": { "enum": ["open", "resolved"] },
+        "observation": {
+          "enum": ["historical", "measured"],
+          "description": "historical: copied from a source as stated and not re-measured by Core."
+        },
+        "observedOn": { "$ref": "common.schema.json#/$defs/date" },
+        "source": { "$ref": "common.schema.json#/$defs/gitSource" },
+        "notes": { "type": "string" }
+      }
+    }
+  }
+}

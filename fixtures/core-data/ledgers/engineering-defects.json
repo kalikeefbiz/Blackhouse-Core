@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "defects": [
+    {
+      "id": "ENG-0001",
+      "project": "harbor-run",
+      "title": "Boats drift through the pier at high tide",
+      "detection": "automated",
+      "evidence": "tests/tide.spec.ts",
+      "cause": {
+        "unknown": true,
+        "reason": "The fixture source records the failure but no cause."
+      },
+      "resolution": null,
+      "regressionCase": null,
+      "status": "open",
+      "observation": "historical",
+      "observedOn": "2026-01-02",
+      "source": {
+        "type": "git",
+        "repository": "example-studio/harbor-run",
+        "path": "docs/TRACKER.md",
+        "commit": "1111111111111111111111111111111111111111",
+        "lines": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "id": "ENG-0002",
+      "project": "harbor-run",
+      "title": "Dock lamps flicker after a save is loaded",
+      "detection": "manual",
+      "evidence": "docs/TRACKER.md#L12",
+      "cause": "Lamp state was restored before the scene finished loading.",
+      "resolution": "Restore lamp state after the scene loads.",
+      "regressionCase": "tests/lamps.test.ts",
+      "status": "resolved",
+      "observation": "measured",
+      "source": {
+        "type": "git",
+        "repository": "example-studio/harbor-run",
+        "path": "docs/TRACKER.md",
+        "commit": "1111111111111111111111111111111111111111",
+        "lines": [
+          12,
+          12
+        ]
+      }
+    }
+  ]
+}
