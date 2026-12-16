@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "technologies": [
+    {
+      "id": "bhwe-0-1",
+      "name": "BlackHouse World Engine (BHWE)",
+      "version": "0.1",
+      "location": {
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "branch": "main",
+        "path": "src/sim/",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "present": true
+      },
+      "status": "production",
+      "ownerProject": "hood-hero",
+      "usedBy": [
+        "hood-hero"
+      ],
+      "area": "world-engine",
+      "evidence": [
+        {
+          "statement": "BHWE 0.1 foundation integration merged in #92; the walkable Reservoir (strip.html) is BHWE's live host.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "docs/BHWE_0_1_INTEGRATION.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "statement": "Default strip.html plays the Lab campaign on the BHWE live host.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              159,
+              163
+            ]
+          }
+        },
+        {
+          "statement": "Deployed from main by the Lab deploy workflow.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": ".github/workflows/deploy-lab.yml",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              17,
+              39
+            ]
+          }
+        },
+        {
+          "statement": "In production in Hood Hero only.",
+          "source": {
+            "type": "assignment",
+            "assignment": "Black House Core V1 foundation brief (Core M0 and M1, without hosting)",
+            "date": "2026-12-16",
+            "quote": "BHWE 0.1 (Hood-Hero-Lab/src/sim/, in production in Hood Hero only)"
+          }
+        }
+      ],
+      "notes": [
+        "AGENTS.md 00E defines BHWE as the shared runtime (gameplay engine and contracts, world simulation and city host), wider than src/sim/; see conflict bhwe-scope."
+      ]
+    },
+    {
+      "id": "valley-world-engine",
+      "name": "ValleyWorldEngine",
+      "location": {
+        "repository": "kalikeefbiz/Almond-Valley",
+        "branch": "main",
+        "path": "src/bhwe.js",
+        "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+        "present": true
+      },
+      "status": "production",
+      "ownerProject": "almond-valley",
+      "usedBy": [
+        "almond-valley"
+      ],
+      "area": "world-engine",
+      "evidence": [
+        {
+          "statement": "Header: Almond Valley Living Settlement Subsystem, adapted from Hood Hero's BHWE architecture; pure simulation module.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "src/bhwe.js",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+            "lines": [
+              1,
+              4
+            ]
+          }
+        },
+        {
+          "statement": "The live renderer constructs it: new ValleyWorldEngine(MAX_AGENTS).",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "src/render.js",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+            "lines": [
+              15,
+              39
+            ]
+          }
+        },
+        {
+          "statement": "Pushing to main builds and deploys the game.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "README.md",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+            "lines": [
+              18,
+              18
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "A separate adaptation that shares concepts but no code with BHWE 0.1. 'production' here means it ships in Almond Valley's deployed build; it is not BHWE 0.1."
+      ]
+    },
+    {
+      "id": "bh-lab-character-lab",
+      "name": "BH Lab Character Lab",
+      "location": {
+        "repository": "kalikeefbiz/BHLab",
+        "branch": "main",
+        "path": "src/labs/character/",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+        "present": true,
+        "route": "/character/"
+      },
+      "status": "experimental",
+      "statusInSource": "active",
+      "ownerProject": "bhlab",
+      "usedBy": [],
+      "area": "lab",
+      "evidence": [
+        {
+          "statement": "Character Lab registered with status active at route character/.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "src/platform/modules.ts",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              23,
+              26
+            ]
+          }
+        },
+        {
+          "statement": "Laboratories: Character active.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              17,
+              18
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "BHLab calls the lab 'active' (built and usable). Core's vocabulary has no 'active'; nothing records it as approved for production use, so it is registered experimental."
+      ]
+    },
+    {
+      "id": "motion-lab-1",
+      "name": "Motion Lab I",
+      "location": {
+        "repository": "kalikeefbiz/BHLab",
+        "branch": "main",
+        "path": "character/index.html",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+        "present": true,
+        "route": "/character/"
+      },
+      "status": "experimental",
+      "ownerProject": "bhlab",
+      "usedBy": [],
+      "area": "lab",
+      "evidence": [
+        {
+          "statement": "/character/ is the Motion Lab: a procedural athlete.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              10,
+              10
+            ]
+          }
+        },
+        {
+          "statement": "Motion Lab and Kinesis are simulations, not asset files. V1 uses their measured motion values as reference numbers (foot contact, balance recovery), not their geometry.",
+          "source": {
+            "type": "external",
+            "url": "https://claude.ai/artifact/MewaMBABqEt4B5BkMJPkHx",
+            "title": "Black House Asset Production Toolkit: V1 scope",
+            "revision": "30",
+            "section": "V1 scope: human characters"
+          }
+        }
+      ]
+    },
+    {
+      "id": "motion-lab-2",
+      "name": "Motion Lab II",
+      "location": {
+        "repository": "kalikeefbiz/BHLab",
+        "branch": "main",
+        "path": "character/2/",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+        "present": true,
+        "route": "/character/2/"
+      },
+      "status": "experimental",
+      "ownerProject": "bhlab",
+      "usedBy": [],
+      "area": "lab",
+      "evidence": [
+        {
+          "statement": "Motion Lab II adds a physical skeleton, interactive balance trials and replay.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              14,
+              14
+            ]
+          }
+        },
+        {
+          "statement": "Experiment guide.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "docs/MOTION-II.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+          }
+        },
+        {
+          "statement": "Motion Lab I and II: 120 Hz physical controller, balance recovery, gait planner. Keep in the Lab. Not a V1 gate.",
+          "source": {
+            "type": "external",
+            "url": "https://claude.ai/artifact/MewaMBABqEt4B5BkMJPkHx",
+            "title": "Black House Asset Production Toolkit: V1 scope",
+            "revision": "30",
+            "section": "What Black House Lab already proves"
+          }
+        }
+      ]
+    },
+    {
+      "id": "motion-lab-3",
+      "name": "Motion Lab III (Astra A01)",
+      "location": {
+        "repository": "kalikeefbiz/BHLab",
+        "branch": "main",
+        "path": "character/3/",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+        "present": true,
+        "route": "/character/3/"
+      },
+      "status": "experimental",
+      "ownerProject": "bhlab",
+      "usedBy": [],
+      "area": "lab",
+      "evidence": [
+        {
+          "statement": "Motion Lab III is the independent Astra human foundation.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              15,
+              15
+            ]
+          }
+        },
+        {
+          "statement": "A working foundation for integration trials; physical iPhone performance, production art topology and broader interaction coverage remain open.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "docs/MOTION-III.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              1,
+              5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "kinesis",
+      "name": "KINESIS",
+      "location": {
+        "repository": "kalikeefbiz/BHLab",
+        "branch": "antigravity/character-kinesis",
+        "path": "src/kinesis/",
+        "commit": "28a46c340de5e9085b0b20ab3580057d286a1074",
+        "present": true,
+        "route": "/character/"
+      },
+      "status": "experimental",
+      "ownerProject": "bhlab",
+      "usedBy": [],
+      "area": "lab",
+      "evidence": [
+        {
+          "statement": "KINESIS is an original biomechanical digital human engine built for the /character/ laboratory (src/kinesis/).",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "docs/KINESIS.md",
+            "commit": "28a46c340de5e9085b0b20ab3580057d286a1074",
+            "branch": "antigravity/character-kinesis",
+            "lines": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "statement": "Published unmodified as a separate preview build from BHLab@28a46c3.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/bhlab-kinesis-preview",
+            "path": "build-info.json",
+            "commit": "4a8bb2b2081b5c9f51b56a1ea6b587aca87ee28a"
+          }
+        },
+        {
+          "statement": "Not merged: BHLab main at the pinned commit contains no src/kinesis/ directory (checked against the tree).",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+          }
+        }
+      ],
+      "notes": [
+        "Exists only on branch antigravity/character-kinesis of BHLab, not on main."
+      ]
+    },
+    {
+      "id": "heartwell-kit",
+      "name": "Heartwell kit",
+      "location": {
+        "repository": "kalikeefbiz/BHLab",
+        "branch": "main",
+        "path": "heartwell/",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+        "present": true,
+        "route": "/heartwell/"
+      },
+      "status": "experimental",
+      "ownerProject": "bhlab",
+      "usedBy": [],
+      "area": "lab",
+      "evidence": [
+        {
+          "statement": "Heartwell inspection, operational replay and reusable game assets (machine.js, machine.d.ts, asset/).",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "heartwell/README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              1,
+              30
+            ]
+          }
+        },
+        {
+          "statement": "Served from the Experimental Lab (status active in BHLab's own vocabulary).",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "src/platform/modules.ts",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              45,
+              48
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "Almond Valley ships its own Heartwell model (src/heartwellModel.js); no source shows Almond Valley importing the BHLab kit, so usedBy is empty."
+      ]
+    },
+    {
+      "id": "bh-lab-hero-fitting-room",
+      "name": "Hood Hero MC fitting room (BHLab /hero/)",
+      "location": {
+        "repository": "kalikeefbiz/BHLab",
+        "branch": "main",
+        "path": "hero/",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+        "present": true,
+        "route": "/hero/"
+      },
+      "status": "experimental",
+      "ownerProject": "bhlab",
+      "usedBy": [],
+      "area": "lab",
+      "neverStandard": true,
+      "evidence": [
+        {
+          "statement": "BHLab main serves the Hood Hero MC at /hero/ (page title 'MC · Stixx City').",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "hero/index.html",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "statement": "Registered as the protagonist page in the build.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "vite.config.ts",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              28,
+              28
+            ]
+          }
+        },
+        {
+          "statement": "No Hood Hero character work is a standard, a baseline or a reference.",
+          "source": {
+            "type": "external",
+            "url": "https://claude.ai/artifact/MewaMBABqEt4B5BkMJPkHx",
+            "title": "Black House Asset Production Toolkit: V1 scope",
+            "revision": "30",
+            "section": "Objective"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hood-hero-character-pipeline",
+      "name": "Hood Hero character pipeline and Character Validation Lab",
+      "location": {
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "branch": "main",
+        "path": "art/pipeline/character/",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "present": true,
+        "route": "/character-lab.html"
+      },
+      "status": "experimental",
+      "ownerProject": "hood-hero",
+      "usedBy": [
+        "hood-hero"
+      ],
+      "neverStandard": true,
+      "evidence": [
+        {
+          "statement": "Hood-Hero-Lab's project rules make Body V1's humanoid skeleton and the likeness pipeline Hood Hero's canonical character foundation.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              106,
+              106
+            ]
+          }
+        },
+        {
+          "statement": "Every new or rebuilt Hood Hero character goes through character-lab.html before production.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              51,
+              51
+            ]
+          }
+        },
+        {
+          "statement": "humanoid_v1 and every other Hood Hero character element is experimental and gets no special status.",
+          "source": {
+            "type": "external",
+            "url": "https://claude.ai/artifact/MewaMBABqEt4B5BkMJPkHx",
+            "title": "Black House Asset Production Toolkit: V1 scope",
+            "revision": "30",
+            "section": "Risks and open decisions"
+          }
+        }
+      ],
+      "notes": [
+        "Registered experimental by studio decision even though Hood Hero's own rules call it canonical; see conflict humanoid-standard."
+      ]
+    },
+    {
+      "id": "asset-production-toolkit",
+      "name": "Black House Asset Production Toolkit",
+      "version": "V1 (planned)",
+      "location": {
+        "repository": "kalikeefbiz/BHLab",
+        "branch": "main",
+        "path": "toolkit/",
+        "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+        "present": false
+      },
+      "status": "planned",
+      "ownerProject": "bhlab",
+      "usedBy": [],
+      "area": "toolkit",
+      "evidence": [
+        {
+          "statement": "Home: BHLab houses the toolkit as a standalone package, separate from the Lab runtime and the public showcase.",
+          "source": {
+            "type": "external",
+            "url": "https://claude.ai/artifact/MewaMBABqEt4B5BkMJPkHx",
+            "title": "Black House Asset Production Toolkit: V1 scope",
+            "revision": "30",
+            "section": "Risks and open decisions"
+          }
+        },
+        {
+          "statement": "BHLab/toolkit/ does not exist at the pinned commit (checked against the BHLab tree).",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "README.md",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8"
+          }
+        },
+        {
+          "statement": "Asset Production Toolkit (planned, BHLab/toolkit/).",
+          "source": {
+            "type": "assignment",
+            "assignment": "Black House Core V1 foundation brief (Core M0 and M1, without hosting)",
+            "date": "2026-12-16",
+            "quote": "Asset Production Toolkit (planned, BHLab/toolkit/)"
+          }
+        }
+      ]
+    }
+  ]
+}

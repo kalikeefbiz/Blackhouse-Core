@@ -1,0 +1,15 @@
+{
+  "name": "@kalikeefbiz/bh-core-services",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The one Black House Core service layer: registry, knowledge, ledger and doctor. The CLI, workspace, API and MCP server call these functions.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./browser": "./src/browser.ts"
+  },
+  "dependencies": {
+    "@kalikeefbiz/bh-contracts": "0.1.0",
+    "ajv": "^8.20.0"
+  }
+}

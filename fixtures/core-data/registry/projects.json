@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "harbor-run",
+      "name": "Harbor Run",
+      "kind": "game",
+      "repository": {
+        "value": {
+          "fullName": "example-studio/harbor-run",
+          "url": "https://github.com/example-studio/harbor-run",
+          "defaultBranch": "main",
+          "pinnedCommit": "1111111111111111111111111111111111111111"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "README.md",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              1,
+              4
+            ]
+          }
+        ]
+      },
+      "status": {
+        "value": "active",
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "docs/TRACKER.md",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              1,
+              6
+            ]
+          }
+        ]
+      },
+      "deploy": {
+        "value": {
+          "target": "Static host",
+          "url": "https://example.com/harbor-run/",
+          "branch": "main"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "README.md",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              6,
+              6
+            ]
+          }
+        ]
+      },
+      "rules": {
+        "value": {
+          "path": "AGENTS.md"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "AGENTS.md",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              1,
+              12
+            ]
+          }
+        ]
+      },
+      "tracker": {
+        "value": {
+          "path": "docs/TRACKER.md"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "docs/TRACKER.md",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      "overrides": [
+        {
+          "id": "fixture-override",
+          "level": "project",
+          "appliesTo": "Example Agent",
+          "effect": "Example Agent may skip the queue rule in this repository only.",
+          "excerpt": "Example Agent is exempt from the queue rule below.",
+          "source": {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "AGENTS.md",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              1,
+              3
+            ]
+          }
+        }
+      ],
+      "notes": [
+        "Fixture project for reference screens."
+      ]
+    },
+    {
+      "id": "field-lab",
+      "name": "Field Lab",
+      "kind": "lab",
+      "repository": {
+        "value": {
+          "fullName": "example-studio/field-lab",
+          "url": "https://github.com/example-studio/field-lab",
+          "defaultBranch": "main",
+          "pinnedCommit": "2222222222222222222222222222222222222222"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/field-lab",
+            "path": "README.md",
+            "commit": "2222222222222222222222222222222222222222",
+            "lines": [
+              1,
+              3
+            ]
+          }
+        ]
+      },
+      "status": {
+        "unknown": true,
+        "reason": "No fixture document states this project's status.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "example-studio/field-lab",
+            "path": "README.md",
+            "commit": "2222222222222222222222222222222222222222"
+          }
+        ]
+      },
+      "deploy": {
+        "value": {
+          "target": "Static host",
+          "url": "https://example.com/field-lab/"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/field-lab",
+            "path": "README.md",
+            "commit": "2222222222222222222222222222222222222222",
+            "lines": [
+              9,
+              9
+            ]
+          }
+        ]
+      },
+      "rules": {
+        "none": true,
+        "note": "No agent-rules file in the fixture repository.",
+        "checked": [
+          {
+            "type": "git",
+            "repository": "example-studio/field-lab",
+            "path": "README.md",
+            "commit": "2222222222222222222222222222222222222222"
+          }
+        ]
+      },
+      "tracker": {
+        "none": true,
+        "checked": [
+          {
+            "type": "git",
+            "repository": "example-studio/field-lab",
+            "path": "README.md",
+            "commit": "2222222222222222222222222222222222222222"
+          }
+        ]
+      }
+    },
+    {
+      "id": "example-site",
+      "name": "Example site",
+      "kind": "website",
+      "repository": {
+        "value": {
+          "fullName": "example-studio/site",
+          "url": "https://github.com/example-studio/site",
+          "defaultBranch": "main",
+          "pinnedCommit": "3333333333333333333333333333333333333333"
+        },
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/site",
+            "path": "README.md",
+            "commit": "3333333333333333333333333333333333333333",
+            "lines": [
+              1,
+              2
+            ]
+          }
+        ]
+      },
+      "status": {
+        "value": "paused",
+        "sources": [
+          {
+            "type": "git",
+            "repository": "example-studio/site",
+            "path": "README.md",
+            "commit": "3333333333333333333333333333333333333333",
+            "lines": [
+              3,
+              3
+            ]
+          }
+        ]
+      },
+      "deploy": {
+        "unknown": true,
+        "reason": "The fixture README names no deployed address."
+      },
+      "rules": {
+        "none": true,
+        "checked": [
+          {
+            "type": "git",
+            "repository": "example-studio/site",
+            "path": "README.md",
+            "commit": "3333333333333333333333333333333333333333"
+          }
+        ]
+      },
+      "tracker": {
+        "none": true,
+        "checked": [
+          {
+            "type": "git",
+            "repository": "example-studio/site",
+            "path": "README.md",
+            "commit": "3333333333333333333333333333333333333333"
+          }
+        ]
+      }
+    }
+  ]
+}

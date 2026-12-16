@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blackhouse-core.schemas/knowledge-index.schema.json",
+  "title": "Knowledge index: generated sections for search",
+  "type": "object",
+  "required": ["schemaVersion", "generator", "documents"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "generator": { "type": "string" },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "sha256", "sections"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "sections": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["heading", "level", "line", "text"],
+              "additionalProperties": false,
+              "properties": {
+                "heading": { "type": "string" },
+                "level": { "type": "integer", "minimum": 0, "maximum": 6 },
+                "line": { "type": "integer", "minimum": 1 },
+                "text": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

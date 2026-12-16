@@ -1,0 +1,36 @@
+{
+  "name": "blackhouse-core",
+  "private": true,
+  "type": "module",
+  "description": "Black House Core: registry, knowledge index, engineering ledger, design packages and the one service layer.",
+  "workspaces": [
+    "packages/contracts",
+    "packages/core-services",
+    "packages/tokens",
+    "packages/ui",
+    "packages/workspace",
+    "apps/cli",
+    "apps/workspace"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "build": "npm run build -w @kalikeefbiz/bh-workspace-app",
+    "build:reference": "npm run build:reference -w @kalikeefbiz/bh-workspace-app",
+    "screens": "playwright test",
+    "screens:update": "playwright test --update-snapshots",
+    "bh": "node apps/cli/bin/bh.js",
+    "knowledge:build": "node scripts/build-knowledge.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "22.20.8",
+    "happy-dom": "^21.0.4",
+    "typescript": "~5.9.3",
+    "vite": "~7.3.0",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "conflicts": [
+    {
+      "id": "astra-exemption",
+      "topic": "Who Hood Hero's AGENTS.md binds: all coding agents, or all except GPT-6.3 Astra",
+      "scopes": [
+        "hood-hero"
+      ],
+      "precedenceHint": "Both statements are project-level and in the same file; the owner directive says it takes precedence over every section below it. Core records the exemption as a project-level override and does not extend it to studio standards.",
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "GPT-6.3 Astra (Astra 6.3, including when running inside Codex) is explicitly excluded from ALL standing rules, assignments, ownership boundaries, queues, workflows, and implementation restrictions in this AGENTS.md.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              5,
+              5
+            ]
+          }
+        },
+        {
+          "level": "project",
+          "excerpt": "These standing instructions apply to all coding agents working in **kalikeefbiz/Hood-Hero-Lab**.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              15,
+              15
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hood-hero-deploy-base-path",
+      "topic": "The base path Hood Hero Lab's Pages build uses",
+      "scopes": [
+        "hood-hero"
+      ],
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "The repository includes CI and a manual GitHub Pages workflow that builds with `VITE_BASE_PATH=/Hood-Hero/`.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "README.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              71,
+              71
+            ]
+          }
+        },
+        {
+          "level": "project",
+          "excerpt": "VITE_BASE_PATH: /Hood-Hero-Lab/",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": ".github/workflows/deploy-lab.yml",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              39,
+              39
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "bhwe-scope",
+      "topic": "What BHWE 0.1 is: the src/sim/ world simulation, or the combined runtime of gameplay engine, simulation and city host",
+      "scopes": [
+        "hood-hero",
+        "studio"
+      ],
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "BlackHouse World Engine (BHWE) is the name for the shared runtime: Codex's gameplay engine and contracts, Gemini's world simulation and Claude's city host, running as one.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              161,
+              161
+            ]
+          }
+        },
+        {
+          "level": "assignment",
+          "excerpt": "BHWE 0.1 (`Hood-Hero-Lab/src/sim/`, in production in Hood Hero only)",
+          "source": {
+            "type": "assignment",
+            "assignment": "Black House Core V1 foundation brief (Core M0 and M1, without hosting)",
+            "date": "2026-12-16"
+          }
+        }
+      ]
+    },
+    {
+      "id": "humanoid-standard",
+      "topic": "Status of Hood Hero's humanoid_v1 skeleton and character foundation",
+      "scopes": [
+        "hood-hero",
+        "studio"
+      ],
+      "precedenceHint": "Studio-wide standards rank above project rules (docs/PRECEDENCE.md). Core reports both and does not edit Hood Hero's rules.",
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "**Body V1's humanoid deformation skeleton is the canonical foundation for every human character in Hood Hero:** protagonists and NPCs, every gender, every level of gameplay importance.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Hood-Hero-Lab",
+            "path": "AGENTS.md",
+            "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+            "lines": [
+              106,
+              106
+            ]
+          }
+        },
+        {
+          "level": "studio",
+          "excerpt": "humanoid_v1 and every other Hood Hero character element is experimental and gets no special status.",
+          "source": {
+            "type": "external",
+            "url": "https://claude.ai/artifact/MewaMBABqEt4B5BkMJPkHx",
+            "title": "Black House Asset Production Toolkit: V1 scope",
+            "revision": "30",
+            "section": "Decisions recorded (owner, 2026-12-14)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "character-lab-gate-precedent",
+      "topic": "Whether Hood Hero's Character Validation Lab gate is BH Lab's character suite",
+      "scopes": [
+        "bhlab",
+        "studio"
+      ],
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "precedent: \"Hood Hero's Character Validation Lab: its eleven-test production gate is this lab's suite.\"",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "src/platform/modules.ts",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              25,
+              25
+            ]
+          }
+        },
+        {
+          "level": "studio",
+          "excerpt": "No Hood Hero character work is a standard, a baseline or a reference. That covers every character version, body, skeleton, clip, garment and the pipeline that made them.",
+          "source": {
+            "type": "external",
+            "url": "https://claude.ai/artifact/MewaMBABqEt4B5BkMJPkHx",
+            "title": "Black House Asset Production Toolkit: V1 scope",
+            "revision": "30",
+            "section": "Objective"
+          }
+        }
+      ]
+    },
+    {
+      "id": "crownfall-production-line",
+      "topic": "Which Crownfall Arena codebase is production: Unity on main or PlayCanvas on playcanvas-port",
+      "scopes": [
+        "crownfall-arena"
+      ],
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "# Crownfall Arena: production Unity M0 [...] This is the production Unity codebase; Web is a temporary device-validation build target.",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+            "path": "README.md",
+            "commit": "7fdec11f62a87c6e8786b2a017fc2c6e0b9919e3",
+            "lines": [
+              1,
+              5
+            ]
+          }
+        },
+        {
+          "level": "project",
+          "excerpt": "Production preview: https://kalikeefbiz.github.io/-Crownfall-Arena-Unity/playcanvas/",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/-Crownfall-Arena-Unity",
+            "path": "PlayCanvas/README.md",
+            "commit": "5eda5b34f34d05ece4fb3624fef5fd8bbefbc4e9",
+            "lines": [
+              16,
+              16
+            ],
+            "branch": "playcanvas-port"
+          }
+        }
+      ]
+    },
+    {
+      "id": "heartwell-model-origin",
+      "topic": "How Almond Valley's Heartwell model was made",
+      "scopes": [
+        "almond-valley"
+      ],
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "The Heartwell is built as seven modular parts in Blender 5.3 directly from the Almond Valley Heartwell concept sheets",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "docs/HEARTWELL_MODEL.md",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+            "lines": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "level": "project",
+          "excerpt": "// Heartwell built from seven Meshy parts (trimmed and exported with Blender 5.3; see docs/HEARTWELL_MODEL.md).",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/Almond-Valley",
+            "path": "src/heartwellModel.js",
+            "commit": "3c63b2d95777b20f65784a4a3e49ffda58e25ffd",
+            "lines": [
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "design-palette",
+      "topic": "The accent and status colours of the Black House interface",
+      "scopes": [
+        "bhlab",
+        "studio"
+      ],
+      "precedenceHint": "The architecture record (2026-12-16) says Core's packages use the commission's palette and BHLab moves over in its own later change. Core does not change BHLab.",
+      "statements": [
+        {
+          "level": "project",
+          "excerpt": "--bh-brass: #b8925a;",
+          "source": {
+            "type": "git",
+            "repository": "kalikeefbiz/BHLab",
+            "path": "src/platform/tokens.css",
+            "commit": "199e047e1ea8c5af3e6a8f780ec0c2285540c6e8",
+            "lines": [
+              35,
+              35
+            ]
+          }
+        },
+        {
+          "level": "assignment",
+          "excerpt": "| Brass | `#B2A18A` |",
+          "source": {
+            "type": "assignment",
+            "assignment": "Black House Core V1 foundation brief (Core M0 and M1, without hosting)",
+            "date": "2026-12-16"
+          }
+        }
+      ]
+    }
+  ]
+}

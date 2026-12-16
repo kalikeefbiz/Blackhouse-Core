@@ -1,0 +1,110 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Type check, unit tests, doctor, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Type check
+        run: npm run typecheck
+      - name: Unit tests
+        run: npm test
+      - name: bh doctor (schemas, integrity, pinned commits)
+        run: npm run -s bh -- doctor
+      - name: Build the workspace (real records; built, not deployed)
+        run: npm run build
+      - name: Build the reference screens (fixture data)
+        run: npm run build:reference
+      - name: Reference build contains fixtures only
+        run: node scripts/check-reference-build.ts
+
+  screens:
+    name: Reference screens (Playwright, desktop and iPhone 14)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # only used to commit first-time baselines on a work branch (step below)
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build:reference
+      # The committed images are the regression fixtures and must come from this CI browser. When a work
+      # branch has none (first run, or after an intentional redesign deleted them), this writes them here and
+      # commits them to the branch, then fails so the next run compares against them. Never on main.
+      - name: Write baselines (only when none are committed, never on main)
+        if: hashFiles('tests/screens/__screenshots__/**/*.png') == '' && github.event_name == 'push' && github.ref != 'refs/heads/main'
+        run: |
+          npx playwright test --update-snapshots
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/screens/__screenshots__
+          git commit -m "Record reference screen baselines from CI Chromium"
+          git push
+          echo "::error::Baselines were recorded and committed. Re-run CI on the new commit to compare against them."
+          exit 1
+      - name: Screenshots and behaviour
+        run: npx playwright test
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screens-failure
+          path: |
+            test-results/
+            playwright-report/
+          retention-days: 7
+
+  reference-preview:
+    name: Deploy reference screens to GitHub Pages
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [check, screens]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build:reference
+      - run: node scripts/check-reference-build.ts
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/workspace/dist-reference
+      - id: deployment
+        uses: actions/deploy-pages@v4

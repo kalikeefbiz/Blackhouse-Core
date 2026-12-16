@@ -1,0 +1,12 @@
+{
+  "name": "@kalikeefbiz/bh-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JSON schemas and TypeScript types for Black House Core records: registry, knowledge and ledger.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schemas/*": "./schemas/*"
+  },
+  "files": ["src", "schemas"]
+}

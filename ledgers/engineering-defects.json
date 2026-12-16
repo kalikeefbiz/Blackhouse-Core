@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "defects": [
+    {
+      "id": "ENG-0001",
+      "project": "hood-hero",
+      "title": "Pre-existing e2e failure on untouched main: the places list includes Rio streets",
+      "detection": "automated",
+      "evidence": "https://github.com/kalikeefbiz/Hood-Hero-Lab/blob/bcccd6b195d3b337871b5ad1bbd836f1a267268c/docs/audits/MAIN_AUDIT_2026-12-15.md#L28-L29",
+      "cause": {
+        "unknown": true,
+        "reason": "The audit records the failing browser test but states no cause."
+      },
+      "resolution": null,
+      "regressionCase": null,
+      "status": "open",
+      "observation": "historical",
+      "observedOn": "2026-12-13",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/audits/MAIN_AUDIT_2026-12-15.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "lines": [
+          28,
+          29
+        ]
+      },
+      "notes": "Historical observation recorded 2026-12-13 and repeated in the 2026-12-15 main audit; not re-measured by Core. Vitest was clean; this is a Playwright browser test. The audit assigns the fix to Claude after D3."
+    },
+    {
+      "id": "ENG-0002",
+      "project": "hood-hero",
+      "title": "Pre-existing e2e failure on untouched main: the Quanny conversation test",
+      "detection": "automated",
+      "evidence": "https://github.com/kalikeefbiz/Hood-Hero-Lab/blob/bcccd6b195d3b337871b5ad1bbd836f1a267268c/docs/audits/MAIN_AUDIT_2026-12-15.md#L28-L29",
+      "cause": {
+        "unknown": true,
+        "reason": "The audit records the failing browser test but states no cause."
+      },
+      "resolution": null,
+      "regressionCase": null,
+      "status": "open",
+      "observation": "historical",
+      "observedOn": "2026-12-13",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/audits/MAIN_AUDIT_2026-12-15.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "lines": [
+          28,
+          29
+        ]
+      },
+      "notes": "Historical observation recorded 2026-12-13 and repeated in the 2026-12-15 main audit; not re-measured by Core. Vitest was clean; this is a Playwright browser test. The audit assigns the fix to Claude after D3."
+    },
+    {
+      "id": "ENG-0003",
+      "project": "hood-hero",
+      "title": "Pre-existing e2e failure on untouched main: the Mr. Lewis conversation test",
+      "detection": "automated",
+      "evidence": "https://github.com/kalikeefbiz/Hood-Hero-Lab/blob/bcccd6b195d3b337871b5ad1bbd836f1a267268c/docs/audits/MAIN_AUDIT_2026-12-15.md#L28-L29",
+      "cause": {
+        "unknown": true,
+        "reason": "The audit records the failing browser test but states no cause."
+      },
+      "resolution": null,
+      "regressionCase": null,
+      "status": "open",
+      "observation": "historical",
+      "observedOn": "2026-12-13",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/audits/MAIN_AUDIT_2026-12-15.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "lines": [
+          28,
+          29
+        ]
+      },
+      "notes": "Historical observation recorded 2026-12-13 and repeated in the 2026-12-15 main audit; not re-measured by Core. Vitest was clean; this is a Playwright browser test. The audit assigns the fix to Claude after D3."
+    },
+    {
+      "id": "ENG-0004",
+      "project": "hood-hero",
+      "title": "Pre-existing e2e failure on untouched main: the presence test",
+      "detection": "automated",
+      "evidence": "https://github.com/kalikeefbiz/Hood-Hero-Lab/blob/bcccd6b195d3b337871b5ad1bbd836f1a267268c/docs/audits/MAIN_AUDIT_2026-12-15.md#L28-L29",
+      "cause": {
+        "unknown": true,
+        "reason": "The audit records the failing browser test but states no cause."
+      },
+      "resolution": null,
+      "regressionCase": null,
+      "status": "open",
+      "observation": "historical",
+      "observedOn": "2026-12-13",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/audits/MAIN_AUDIT_2026-12-15.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "lines": [
+          28,
+          29
+        ]
+      },
+      "notes": "Historical observation recorded 2026-12-13 and repeated in the 2026-12-15 main audit; not re-measured by Core. Vitest was clean; this is a Playwright browser test. The audit assigns the fix to Claude after D3."
+    },
+    {
+      "id": "ENG-0005",
+      "project": "hood-hero",
+      "title": "Playtest-note button sat on top of the Menu button in the city",
+      "detection": "agent-reported",
+      "evidence": "https://github.com/kalikeefbiz/Hood-Hero-Lab/blob/bcccd6b195d3b337871b5ad1bbd836f1a267268c/docs/audits/MAIN_AUDIT_2026-12-15.md#L23-L24",
+      "cause": "The gold playtest-note button overlapped Menu since Gear joined Menu on the top row.",
+      "resolution": "The button now sits under that row (src/strip/strip.css). Before/after checked at iPhone 14 size.",
+      "regressionCase": null,
+      "status": "resolved",
+      "observation": "historical",
+      "observedOn": "2026-12-15",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/audits/MAIN_AUDIT_2026-12-15.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "lines": [
+          23,
+          24
+        ]
+      },
+      "notes": "Found and fixed in the 2026-12-15 audit (A1). The audit names no automated regression test."
+    },
+    {
+      "id": "ENG-0006",
+      "project": "hood-hero",
+      "title": "First load is heavy for a phone on cellular (~126 MB, ~50 s for the whole city on a fast link)",
+      "detection": "agent-reported",
+      "evidence": "https://github.com/kalikeefbiz/Hood-Hero-Lab/blob/bcccd6b195d3b337871b5ad1bbd836f1a267268c/docs/audits/MAIN_AUDIT_2026-12-15.md#L25-L26",
+      "cause": {
+        "unknown": true,
+        "reason": "The audit measures the total download and notes the MC alone is 11 MB, but states no single cause."
+      },
+      "resolution": null,
+      "regressionCase": null,
+      "status": "open",
+      "observation": "historical",
+      "observedOn": "2026-12-15",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/audits/MAIN_AUDIT_2026-12-15.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "lines": [
+          25,
+          26
+        ]
+      },
+      "notes": "Not a crash. The audit asks for an on-device check by the owner before more is added. Measured in Chromium iPhone 14 emulation, not on a device."
+    },
+    {
+      "id": "ENG-0007",
+      "project": "hood-hero",
+      "title": "Buildings stand backwards depending on which copy of a GLB loads first (R01)",
+      "detection": "manual",
+      "evidence": "https://github.com/kalikeefbiz/Hood-Hero-Lab/blob/bcccd6b195d3b337871b5ad1bbd836f1a267268c/docs/environment/DEFECT_REGISTER.md#L20",
+      "cause": "loadScene returns the original scene first and clones for later copies. Object3D.copy copies the quaternion, so a π-turned source became Euler (π,0,π); the old rotation.y = rotY then left the clone flipped.",
+      "resolution": "src/strip/placement.ts applyPlacement resets the whole rotation.",
+      "regressionCase": "src/tests/environment.test.ts",
+      "status": "resolved",
+      "observation": "historical",
+      "source": {
+        "type": "git",
+        "repository": "kalikeefbiz/Hood-Hero-Lab",
+        "path": "docs/environment/DEFECT_REGISTER.md",
+        "commit": "bcccd6b195d3b337871b5ad1bbd836f1a267268c",
+        "lines": [
+          20,
+          20
+        ]
+      },
+      "notes": "Detection: found in the environment defect register's before/after review (shots/register/R01-*). Not re-measured by Core."
+    }
+  ]
+}

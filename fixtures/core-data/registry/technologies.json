@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "technologies": [
+    {
+      "id": "tide-sim",
+      "name": "Tide simulation",
+      "version": "0.2",
+      "location": {
+        "repository": "example-studio/harbor-run",
+        "branch": "main",
+        "path": "src/tide/",
+        "commit": "1111111111111111111111111111111111111111",
+        "present": true
+      },
+      "status": "production",
+      "ownerProject": "harbor-run",
+      "usedBy": [
+        "harbor-run"
+      ],
+      "area": "world-engine",
+      "evidence": [
+        {
+          "statement": "The live game constructs the tide simulation.",
+          "source": {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "src/main.ts",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              10,
+              12
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gait-bench",
+      "name": "Gait bench",
+      "location": {
+        "repository": "example-studio/field-lab",
+        "branch": "main",
+        "path": "bench/",
+        "commit": "2222222222222222222222222222222222222222",
+        "present": true,
+        "route": "/bench/"
+      },
+      "status": "experimental",
+      "statusInSource": "active",
+      "ownerProject": "field-lab",
+      "usedBy": [],
+      "area": "lab",
+      "evidence": [
+        {
+          "statement": "The lab lists the gait bench as active.",
+          "source": {
+            "type": "git",
+            "repository": "example-studio/field-lab",
+            "path": "README.md",
+            "commit": "2222222222222222222222222222222222222222",
+            "lines": [
+              5,
+              5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "crate-kit",
+      "name": "Crate kit",
+      "location": {
+        "repository": "example-studio/field-lab",
+        "branch": "main",
+        "path": "kit/",
+        "commit": "2222222222222222222222222222222222222222",
+        "present": false
+      },
+      "status": "planned",
+      "ownerProject": "field-lab",
+      "usedBy": [],
+      "area": "toolkit",
+      "evidence": [
+        {
+          "statement": "Planned in the lab's roadmap.",
+          "source": {
+            "type": "git",
+            "repository": "example-studio/field-lab",
+            "path": "README.md",
+            "commit": "2222222222222222222222222222222222222222",
+            "lines": [
+              7,
+              7
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fixture-engine",
+      "name": "Fixture engine",
+      "location": {
+        "repository": "example-studio/harbor-run",
+        "branch": "main",
+        "path": "src/engine/",
+        "commit": "1111111111111111111111111111111111111111",
+        "present": true
+      },
+      "status": "production",
+      "ownerProject": "harbor-run",
+      "usedBy": [
+        "harbor-run"
+      ],
+      "area": "world-engine",
+      "evidence": [
+        {
+          "statement": "Fixture evidence.",
+          "source": {
+            "type": "git",
+            "repository": "example-studio/harbor-run",
+            "path": "src/engine/index.ts",
+            "commit": "1111111111111111111111111111111111111111",
+            "lines": [
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
